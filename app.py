@@ -1,7 +1,8 @@
-from congif import APP_NAME, VERSION
+from config import APP_NAME, VERSION
 
 def main():
-    print(f"Välkommen till {APP_NAME} v{VERSION}")
+    name = input("Vad heter du? ")
+    print(f"Välkommen till {APP_NAME} v{VERSION}, {name}")
 
 if __name__ == "__main__":
     main()
